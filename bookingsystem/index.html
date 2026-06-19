@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Mingsha Luxe Nail Studio | Booking
+</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="hero">
+
+<img src="images/mingsha-logo.jpg"
+class="logo">
+
+
+<h1>
+Mingsha Luxe Nail Studio
+</h1>
+
+<p>
+The Home of Soft Glam
+</p>
+
+</header>
+
+
+
+<section class="booking-container">
+
+
+<h2>
+💅 Book Your Appointment
+</h2>
+
+<p>
+Reserve your nail appointment with us.
+</p>
+
+
+
+<form id="bookingForm">
+
+
+<div class="card">
+
+<h3>
+Customer Information
+</h3>
+
+
+<label>
+Full Name
+</label>
+
+<input 
+type="text"
+id="name"
+placeholder="Your full name"
+required>
+
+
+
+<label>
+Contact Number
+</label>
+
+<input 
+type="text"
+id="phone"
+placeholder="09xxxxxxxxx"
+required>
+
+
+
+<label>
+Email Address
+</label>
+
+<input 
+type="email"
+id="email"
+placeholder="Your email"
+required>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+💅 Service Selection
+</h3>
+
+
+<select id="service"
+required>
+
+
+<option value="">
+Select Service
+</option>
+
+
+<option value="Gel Manicure|399">
+Gel Manicure - ₱399
+</option>
+
+
+<option value="Soft Gel Extensions|599">
+Soft Gel Extensions - ₱599
+</option>
+
+
+<option value="Hardgel Overlay|699">
+Hardgel Overlay - ₱699
+</option>
+
+
+<option value="Hardgel Extensions|799">
+Hardgel Extensions - ₱799
+</option>
+
+
+<option value="Removal My Work|149">
+Removal (My Work) - ₱149
+</option>
+
+
+<option value="Removal Not My Work|299">
+Removal (Not My Work) - ₱299
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+📅 Booking Details
+</h3>
+
+
+<label>
+Choose Date
+</label>
+
+<input 
+type="date"
+id="date"
+required>
+
+
+
+<label>
+Choose Time
+</label>
+
+
+<select id="time"
+required>
+
+
+<option>
+8:00 AM
+</option>
+
+<option>
+12:30 PM
+</option>
+
+<option>
+3:30 PM
+</option>
+
+<option>
+6:30 PM
+</option>
+
+<option>
+Night Glam 8:00 PM - 6:00 AM
+</option>
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+<div class="payment-summary">
+
+
+<h3>
+Reservation Fee
+</h3>
+
+
+<h1>
+₱200
+</h1>
+
+
+<p>
+Required to secure your slot
+</p>
+
+
+</div>
+
+
+
+
+
+<button type="submit">
+
+Confirm Booking
+
+</button>
+
+
+
+</form>
+
+
+
+</section>
+
+
+
+
+<div id="paymentModal"
+class="modal">
+
+
+<div class="modal-box">
+
+
+<h2>
+Payment Required 💗
+</h2>
+
+
+<p>
+Please pay ₱200 reservation fee
+</p>
+
+
+<img src="images/payment-qr.jpg"
+class="qr">
+
+
+
+<input 
+type="file"
+id="receipt"
+accept="image/*">
+
+
+
+<button id="submitPayment" type="button">
+Submit Payment
+</button>
+
+
+
+</div>
+
+</div>
+
+
+
+
+
+<script type="module"
+src="js/booking.js">
+</script>
+
+
+</body>
+
+</html>
